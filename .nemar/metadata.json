@@ -1,0 +1,36 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008896",
+  "source": "openneuro",
+  "source_id": "ds008896",
+  "title": "Preprocessed EEG data in CLN3 disease and NIH healthy volunteers",
+  "authors": {
+    "Taylor M. Harris": {},
+    "A. Ivano Triggiani": {},
+    "Audrey Thurm": {},
+    "Birgit Mathes": {},
+    "Canan Basar-Eroglu": {},
+    "Ashura Buckley": {},
+    "Ariane Soldatos": {},
+    "Eva H. Baker": {},
+    "An Dang Do": {},
+    "Sara K. Inati": {}
+  },
+  "license": "CC0",
+  "dataset_type": "derivative",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008896.v1.0.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.11.0",
+  "recording_modality": [
+    "eeg"
+  ],
+  "datatypes": [
+    "eeg"
+  ]
+}
