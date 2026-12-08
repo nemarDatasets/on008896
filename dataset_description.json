@@ -1,27 +1,33 @@
 {
-    "Name": "Preprocessed EEG data in CLN3 disease and NIH healthy volunteers",
-    "BIDSVersion": "1.11.0",
-    "DatasetType": "derivative",
-    "Description": "Preprocessed resting-state EEG recordings from individuals with genetically confirmed CLN3 disease and NIH healthy volunteers included in the quantitative EEG and normative modeling analyses.",
-    "GeneratedBy": [
-        {
-            "Name": "EEGLAB",
-            "Version": "2024.2.1",
-            "Description": "EEG preprocessing performed in EEGLAB, including filtering, epoching, artifact rejection, and ICA-based artifact removal."
-        }
-    ],
-    "Authors": [
-        "Taylor M. Harris",
-        "A. Ivano Triggiani",
-        "Audrey Thurm",
-        "Birgit Mathes",
-        "Canan Basar-Eroglu",
-        "Ashura Buckley",
-        "Ariane Soldatos",
-        "Eva H. Baker",
-        "An Dang Do",
-        "Sara K. Inati"
-    ],
-    "DatasetDOI": "doi:10.18112/openneuro.ds008896.v1.0.1",
-    "License": "CC0"
+  "Name": "Preprocessed EEG data in CLN3 disease and NIH healthy volunteers",
+  "BIDSVersion": "1.11.0",
+  "DatasetType": "derivative",
+  "Description": "Preprocessed resting-state EEG recordings from individuals with genetically confirmed CLN3 disease and NIH healthy volunteers included in the quantitative EEG and normative modeling analyses.",
+  "GeneratedBy": [
+    {
+      "Name": "EEGLAB",
+      "Version": "2024.2.1",
+      "Description": "EEG preprocessing performed in EEGLAB, including filtering, epoching, artifact rejection, and ICA-based artifact removal."
+    }
+  ],
+  "Authors": [
+    "Taylor M. Harris",
+    "A. Ivano Triggiani",
+    "Audrey Thurm",
+    "Birgit Mathes",
+    "Canan Basar-Eroglu",
+    "Ashura Buckley",
+    "Ariane Soldatos",
+    "Eva H. Baker",
+    "An Dang Do",
+    "Sara K. Inati"
+  ],
+  "DatasetDOI": "10.82901/nemar.on008896",
+  "License": "CC0",
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.18112/openneuro.ds008896.v1.0.1"
+    }
+  ],
+  "Version": "1.0.0"
 }
