@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on008896",
-  "source": "openneuro",
-  "source_id": "ds008896",
+  "pipeline_stage": "validated",
   "title": "Preprocessed EEG data in CLN3 disease and NIH healthy volunteers",
+  "license": "CC0",
+  "dataset_type": "derivative",
   "authors": {
     "Taylor M. Harris": {},
     "A. Ivano Triggiani": {},
@@ -16,21 +16,64 @@
     "An Dang Do": {},
     "Sara K. Inati": {}
   },
-  "license": "CC0",
-  "dataset_type": "derivative",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008896.v1.0.1",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008896",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008896",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.11.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "370 MB (96 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".set",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Preprocessed resting-state EEG recordings from individuals with genetically confirmed CLN3 disease and NIH healthy volunteers, shared in BIDS Derivatives format as EEGLAB .set files. The data were used for quantitative EEG and normative modeling analyses. Only the NIH healthy-volunteer recordings included in the normative analysis are provided.",
+  "methods_description": "Five-minute quiet-wakefulness segments were selected, excluding sleep, photic stimulation, and hyperventilation. Preprocessing in EEGLAB included 1-45 Hz band-pass filtering, 60-Hz notch filtering for NIH recordings, 4-second epoching, artifact rejection, and ICA-based removal of ocular, muscular, and electrocardiographic artifacts. CLN3 datasets are stored with a common-average reference. For spectral analyses, posterior channels P3, P4, O1, and O2 were re-referenced to Fz.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "resting-state"
+    },
+    {
+      "term": "CLN3 disease"
+    },
+    {
+      "term": "Batten disease"
+    },
+    {
+      "term": "normative modeling"
+    },
+    {
+      "term": "quantitative EEG"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "278e42cd341f8c92e040b647125c7f16a13ec4539b5e24938f16276dd024a659"
 }
