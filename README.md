@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008896-blue)](https://doi.org/10.82901/nemar.on008896)
+
 Preprocessed EEG data in CLN3 disease and NIH healthy volunteers
 
 This dataset contains preprocessed resting-state EEG recordings from individuals with genetically confirmed CLN3 disease and NIH healthy volunteers.
